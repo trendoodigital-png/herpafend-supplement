@@ -1,0 +1,29 @@
+# Herpafend Independent Guide
+
+> Independent, affiliate-funded information site about Herpafend, a dietary supplement for immune wellness. Not the manufacturer or seller. Facts checked 30 November 2026.
+
+## Key facts
+- Capsule form; 2 capsules nightly; 60 capsules per bottle (30-day supply).
+- Labeled gluten free and GMO free; no allergen statement.
+- Sold online through the official website.
+- Refunds within 60 days of delivery; original shipping is non-refundable.
+- No clinical trial of the finished product was found.
+- The sales page makes disease claims that this site does not repeat.
+- Prices per order page: 2 Bottles $79/bottle, total $158 (shipping), 6 Bottles $49/bottle, total $294 (Free US shipping & 2 bonus gifts), 3 Bottles $69/bottle, total $207 (shipping, free bonus book)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://herpafend-supplement.vercel.app/): overview and product information
+- [Benefits](https://herpafend-supplement.vercel.app/#benefits)
+- [How It Works](https://herpafend-supplement.vercel.app/#how-it-works)
+- [Ingredients](https://herpafend-supplement.vercel.app/#ingredients)
+- [Pricing](https://herpafend-supplement.vercel.app/#pricing)
+- [FAQ](https://herpafend-supplement.vercel.app/#faqs)
+- [Sources](https://herpafend-supplement.vercel.app/#sources): educational resources
+- [Privacy Policy](https://herpafend-supplement.vercel.app/privacy-policy/)
+- [Terms of Use](https://herpafend-supplement.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://herpafend-supplement.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://herpafend-supplement.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://herpafend-supplement.vercel.app/shipping-policy/)
+- [Refund Policy](https://herpafend-supplement.vercel.app/refund-policy/)
